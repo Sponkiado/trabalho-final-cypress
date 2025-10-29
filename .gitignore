@@ -1,0 +1,21 @@
+# Dependências
+node_modules/
+
+# Relatórios e resultados de teste
+reports/
+screenshots/
+videos/
+
+# Arquivos temporários do Cypress
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+
+# Arquivos de sistema / IDE
+.DS_Store
+Thumbs.db
+*.log
+
+# Cache e configs locais
+package-lock.json
+.env
